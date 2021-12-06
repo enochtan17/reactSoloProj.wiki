@@ -14,7 +14,7 @@ email  | string  | not null, unique, email  |
   column name   |   data type    |  details  |
 ------------- | -------------  | --------  |
 id  | integer  |  not null, primary key  |
-host  | integer  | not null, foreign key, references users.id |
+hostId  | integer  | not null, foreign key, references users.id |
 name  | string  | not null, unique |
 location  | string  | not null |
 details  | string  | not null  |
