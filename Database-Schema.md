@@ -19,5 +19,5 @@ location  | string  | not null |
 details  | string  | not null  |
 date  | string  | not null |
 time | string | not null |
-host  | string  | not null  |
+host  | string  | not null, unique |
 attendees | string | |
