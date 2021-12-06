@@ -15,16 +15,16 @@ email  | string  | not null, unique, email  |
 ------------- | -------------  | --------  |
 id  | integer  |  not null, primary key  |
 name  | string  | not null, unique |
+host  | integer  | not null, foreign key, references users.id |
 location  | string  | not null |
 details  | string  | not null  |
 date  | string  | not null |
 time | string | not null |
-host  | string  | not null, unique |
 
-## rsvpLists
+## rsvps
 
 column name   |   data type    |  details  |
 ------------- | -------------  | --------  |
 id  | integer  |  not null, primary key  |
-eventId  | integer  | not null, references event.id |
-attendees | string | |
+eventId  | integer  | not null, references events.id |
+userId  | integer  | not null, references users.id |
