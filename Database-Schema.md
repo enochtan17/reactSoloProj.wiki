@@ -15,8 +15,10 @@ email  | string  | not null, unique, email  |
 ------------- | -------------  | --------  |
 id  | integer  |  not null, primary key  |
 eventName  | string  | not null, unique |
-eventDescription  | string  | not null  |
-eventCreator  | string  | (optional?)  |
+eventLocation  | string  | not null |
+eventDetails  | string  | not null  |
+eventDate  | string  | not null |
+eventHost  | string  | not null  |
 
 ## rsvp ?? not sure if i need yet
 
