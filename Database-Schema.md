@@ -14,11 +14,12 @@ email  | string  | not null, unique, email  |
   column name   |   data type    |  details  |
 ------------- | -------------  | --------  |
 id  | integer  |  not null, primary key  |
-eventName  | string  | not null, unique |
-eventLocation  | string  | not null |
-eventDetails  | string  | not null  |
-eventDate  | string  | not null |
-eventHost  | string  | not null  |
+name  | string  | not null, unique |
+location  | string  | not null |
+details  | string  | not null  |
+date  | string  | not null |
+host  | string  | not null  |
+attendees | string | ?not sure about where to put this one yet. |
 
 ## rsvp ?? not sure if i need yet
 
